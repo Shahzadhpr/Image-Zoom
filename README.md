@@ -1,29 +1,107 @@
 # Image Zoom on Hover 🔎✨
-This project implements an image zoom effect with mouse movement. In this project, without using any library or framework, it uses only vanilla JavaScript, along with HTML and CSS, to apply a precise and smooth zoom effect on the exact point where the mouse is positioned. 🎯🖱️
 
-## Features 🚀
- - Smooth and responsive zoom while moving the mouse 
- - Set the zoom center based on the exact mouse position 
- - Reset the image back to its normal state when the mouse leaves 
- - Designed without any extra libraries; only HTML, CSS, Vanilla JavaScript 
- - Useful for galleries, product showcases, high-quality images, and more 
+[![Made with Vanilla JS](https://img.shields.io/badge/Made%20with-Vanilla%20JS-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-## Contact Me 📬
-If you have any suggestions or would like to collaborate, feel free to message me: 🤝😊
+A sleek and interactive image zoom effect that follows your mouse cursor with precision! This project implements a smooth, lens-like zoom effect without any external libraries - just pure HTML, CSS, and Vanilla JavaScript.
 
-LinkedIn: https://www.linkedin.com/in/your-link 
+### ✨ Live Demo
 
-Email: your-email@example.com 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://shahzadhpr.github.io/Image-Zoom)
 
-Telegram: https://t.me/yourID 
+*Click on the badge above to view the live demo 👆*
 
-## Support the Project ⭐
-If this repo is useful for you: 🙌
+&nbsp;
 
-⭐ Give a star to the repo
+## 🎯 Features
 
-Or even leave a short comment 
+- 🔍 **Precision Zoom** - Zoom exactly where your mouse points
+- 🎨 **Smooth Animation** - Butter-smooth transition effects
+- ⚡ **Performance Optimized** - Lightweight and fast
+- 📱 **Responsive Design** - Works on different screen sizes
+- 🖱️ **Auto Reset** - Returns to normal when mouse leaves
+- 🧩 **Zero Dependencies** - No jQuery, no React, no frameworks!
 
-It really helps and brings motivation. 
+&nbsp;
 
-Thanks for your time and for visiting the repo! 🙌🎉
+## 🚀 How It Works
+
+The zoom effect is achieved by dynamically adjusting the image's `transform-origin` property based on mouse coordinates, combined with a smooth CSS `transform: scale()` effect.
+
+```javascript
+// Core concept
+const x = (mouseX / imageWidth) * 100;
+const y = (mouseY / imageHeight) * 100;
+image.style.transformOrigin = `${x}% ${y}%`;
+image.style.transform = "scale(2)";
+```
+
+&nbsp;
+
+## 🌟 Use Cases
+- 🛍️ E-commerce Product Gallery - Show product details
+
+- 🖼️ Photography Portfolios - Display high-res images
+
+- 🎨 Art Galleries - Explore artwork details
+
+- 🏠 Real Estate Listings - View property photos
+
+- 📚 Digital Archives - Examine document details
+
+&nbsp;
+
+## 🔧 Technical Details
+- Event Handlers: mousemove, mouseleave
+
+- CSS Properties: transform, transform-origin, transition
+
+- Performance: Uses requestAnimationFrame for smooth rendering
+
+- No external dependencies - Pure Web APIs
+
+&nbsp;
+
+## 📝 License
+This project is open source and available under the MIT License.
+
+&nbsp;
+
+## 📬 Contact
+
+<div align="left">
+  <a href="https://www.linkedin.com/in/hassanpourshahzad" target="_blank" style="display: inline-block; margin-right: 10px; vertical-align: middle;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" height="35" width="35" alt="LinkedIn"/>
+  </a>
+  <a href="https://t.me/Shahzad_hpr" target="_blank" style="display: inline-block; margin-right: 10px; vertical-align: middle;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" height="35" width="35" alt="Telegram"/>
+  </a>
+  <a href="mailto:hprshahzad29@gmail.com" target="_blank" style="display: inline-block; margin-right: 10px; vertical-align: middle;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" height="35" width="35" alt="Email"/>
+  </a>
+</div>
+
+&nbsp;
+
+## 🌟 Like this project?
+If you find this useful, please consider:
+
+- ⭐ Starring this repository
+
+- 🍴 Forking for your own use
+
+- 🔄 Sharing with others
+
+- 💬 Leaving feedback or suggestions
+
+&nbsp;
+
+<div align="center">
+👨‍💻 Developed with ❤️ by Shahzad Hassanpour
+
+"Every great project starts with a single line of code"
+
+Thanks for visiting! 🎉🙌
+
+</div>
